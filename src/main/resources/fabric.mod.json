@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "backrooms",
+	"version": "${version}",
+	"name": "backrooms",
+	"description": "Implements Backrooms blocks, and entities",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://ogroles.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/backrooms/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ogroles.backroomsmod.Backrooms"
+		],
+		"fabric-datagen": [
+			"net.ogroles.backroomsmod.BackroomsDataGenerator"
+		],
+        "client": [
+          "net.ogroles.backroomsmod.BackroomsModClient"
+        ]
+	},
+	"mixins": [
+		"backrooms.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.5",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
